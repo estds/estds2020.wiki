@@ -11,4 +11,4 @@ Pages are where formal contents are published. See how to [[create or edit pages
 
 ### Adding blog posts
 
-Posts or blog posts are less formal contents to be published. See how to [[create and or posts]].
+Less formal contents are to be published in posts or blog posts. See how to [[create and or posts]].
